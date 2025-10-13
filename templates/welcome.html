@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CurrencyTradingWeb</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="login-container">
+    {% if welcomeText  %}
+     <!-- <h1>Bienvenido a la aplicacion {{ welcomeText  }}</h1>  -->
+    {{ welcomeText | safe }}
+    {% else %}
+    <h1>Bienvenido a la aplicacion</h1>
+    {% endif %}
+  </div>
+</body>
+</html>
